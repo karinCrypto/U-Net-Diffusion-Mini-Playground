@@ -1,3 +1,7 @@
+https://wikidocs.net/275453 > 이 독스 정리하기에 되게 좋음 
+
+
+
 U-Net Diffusion Mini Playground
 
 FashionMNIST로 시작하는 이미지 생성 입문 프로젝트
