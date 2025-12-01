@@ -1,7 +1,8 @@
 https://wikidocs.net/275453 > 이 독스 정리하기에 되게 좋음 
 
-
-
+https://www.emergentmind.com/topics/hardware-lottery
+https://www.mdpi.com/2504-4990/5/2/24
+https://research.kuleuven.be/portal/en/project/3E230402
 U-Net Diffusion Mini Playground
 
 FashionMNIST로 시작하는 이미지 생성 입문 프로젝트
